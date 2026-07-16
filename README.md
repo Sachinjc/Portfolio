@@ -1,6 +1,6 @@
 🚀 Sachin Kumar — Portfolio
 
-🔗 Live Demo: [Add your deployed link here]
+🔗 Live Demo: https://portfolio-six-liard-91.vercel.app/
 📧 Email: sachinmech1414@gmail.com
 💼 LinkedIn: linkedin.com/in/sachinkumar121d
 🐙 GitHub: github.com/Sachinjc
