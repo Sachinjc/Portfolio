@@ -13,9 +13,7 @@ import {
   Code2,
 } from "lucide-react";
 
-/* ------------------------------------------------------------------ */
-/* DATA — every value below comes directly from the brief provided.    */
-/* ------------------------------------------------------------------ */
+
 
 const PROFILE = {
   name: "Sachin Kumar",
@@ -97,7 +95,7 @@ const PROJECTS = [
     demo: "https://smart-ai-resume-analyzer-1wpw.onrender.com/",
   },
   {
-    name: "MVN Car Rental Management System",
+    name: "MZP Car Rental Management System",
     description:
       "A full-stack vehicle rental platform allowing users to browse available vehicles, book rentals, manage reservations, and track booking history through a secure and intuitive interface.",
     stack: ["Java", "Spring Boot", "React", "MySQL", "REST APIs", "Spring Security"],
