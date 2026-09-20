@@ -131,8 +131,8 @@ const EDUCATION = {
 };
 
 const ACHIEVEMENTS = {
-  leetcode: 700,
-  dsa: 1100,
+  leetcode: 790,
+  dsa: 1300,
   categories: [
     "Arrays",
     "Trees",
